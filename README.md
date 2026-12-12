@@ -24,6 +24,6 @@
 Clone the repository to your local machine and install the required dependencies:
 
 ```bash
-git clone [[https://github.com/your-username/your-repo.git](https://github.com/shinorix-encode/IG-report-bot-botne)]
+git clone (https://github.com/shinorix-encode/IG-report-bot-botne)]
 cd your-repo
 pip install -r requirements.txt
